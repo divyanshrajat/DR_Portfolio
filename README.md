@@ -1,11 +1,11 @@
 # Divyansh Rajat — AI/ML & Backend Developer | Systems & Research Dossier
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Website-1A56DB?style=for-the-badge&logo=github)](https://divyanshrajat.github.io/DR_Portfolio/)
-[![SIH 2026 Finalist](https://img.shields.io/badge/Smart%20India%20Hackathon-2026%20National%20Finalist-0F766E?style=for-the-badge&logo=shield)](https://github.com/divyanshrajat/NyayaVault)
+[![SIH 2026](https://img.shields.io/badge/Smart%20India%20Hackathon-2026%20Institute%20Round-0F766E?style=for-the-badge&logo=shield)](https://github.com/divyanshrajat/NyayaVault)
 [![Lighthouse Score](https://img.shields.io/badge/Lighthouse-100%2F100-success?style=for-the-badge)](https://divyanshrajat.github.io/DR_Portfolio/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-amber.svg?style=for-the-badge)](LICENSE)
 
-Personal engineering portfolio, systems architecture monograph, and research dossier of **Divyansh Rajat** — Computer Science & Engineering candidate at Baba Banda Singh Bahadur Engineering College (BBSBEC), affiliated with I.K. Gujral Punjab Technical University (IKGPTU), Smart India Hackathon (SIH 2026) National Finalist, and published AI/ML researcher.
+Personal engineering portfolio, systems architecture monograph, and research dossier of **Divyansh Rajat** — Computer Science & Engineering candidate at Baba Banda Singh Bahadur Engineering College (BBSBEC), affiliated with I.K. Gujral Punjab Technical University (IKGPTU), Smart India Hackathon 2026 participant (institute round cleared on two problem statements), and published AI/ML researcher.
 
 ---
 
@@ -23,8 +23,8 @@ This portfolio is built following the **Architectural Monograph** philosophy:
 
 | Project | Domain | Architecture Highlights | GitHub Link |
 | :--- | :--- | :--- | :--- |
-| **CheckReality AI** | AI & Multimodal Deepfake Forensics | Dual-stream ResNet-18 + SpecAugment CNN, Bayesian multi-modal fusion, Grad-CAM explainability, SHA-256 tamper-evident verification. | [CheckRealityAI](https://github.com/divyanshrajat/CheckRealityAI) |
-| **NyayaVault** | Cybersecurity & Air-Gapped Systems | **SIH 2026 National Finalist**. 100% offline legal evidence vault, in-browser WebGPU quantized NLP (LaMini-Flan-T5), SHA-256 hash chains compliant with Section 63 BSA. | [NyayaVault](https://github.com/divyanshrajat/NyayaVault) |
+| **CheckReality AI** | AI & Multimodal Deepfake Forensics | Dual RoBERTa-base (text), EfficientNet-B3 (images), dual-stream EfficientNet-B0 + BiLSTM (video), ResNet-18 on log-Mel spectrograms (audio), Bayesian reliability-weighted fusion, Grad-CAM explainability, SHA-256 tamper-evident verification. | [CheckRealityAI](https://github.com/divyanshrajat/CheckRealityAI) |
+| **NyayaVault** | Cybersecurity & Air-Gapped Systems | **SIH 2026 (SIH26190), institute round cleared.** 100% offline legal evidence vault, in-browser WebGPU quantized NLP (LaMini-Flan-T5), SHA-256 hash chains compliant with Section 63 BSA. | [NyayaVault](https://github.com/divyanshrajat/NyayaVault) |
 | **ULPF** | Backend & Distributed Systems | Universal Log Pre-processing Middleware (SIH26156 / NTRO). Zero-copy regex pipeline, OpenSearch 2.11 integration, sub-0.8ms line latency, Qwen2.5-Coder parsing. | [ULPF](https://github.com/divyanshrajat/ULPF) |
 | **AI Plagiarism Detector** | NLP & Academic Integrity | Dense semantic embeddings (`all-MiniLM-L6-v2`), sliding-window Cosine Similarity, dynamic stylometric perplexity heuristics, multi-format OCR extraction. | [AI-Based-Plagiarism](https://github.com/divyanshrajat/AI-Based-Plagiarism-and-Writing-Analysis-system-) |
 | **Chat Application** | Cryptography & Networking | Multi-threaded TCP client-server architecture, 2048-bit RSA asymmetric key exchange, zero-knowledge wire relay, Tkinter desktop GUI. | [Chat-application](https://github.com/divyanshrajat/Chat-application) |
